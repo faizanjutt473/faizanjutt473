@@ -14,7 +14,7 @@
 </div>
 
 <!-- ===================== PROFILE ROLES ===================== -->
-<h2 align="center">🚀 Professional Profile</h2>
+<h2 align="center"> Professional Profile</h2>
 
 <p align="center"><b>As a</b></p>
 
