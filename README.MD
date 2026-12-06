@@ -14,7 +14,7 @@
 </div>
 
 <!-- ===================== PROFILE ROLES ===================== -->
-<h2 align="center"> Professional Profile</h2>
+<h2 align="center"><img src="assets/logo2.png" height="38" align="absmiddle" alt="logo"/>&nbsp;Professional Profile</h2>
 
 <p align="center"><b>As a</b></p>
 
@@ -26,19 +26,19 @@
   <img src="https://img.shields.io/badge/Data_Analytics-1a1b27?style=for-the-badge&logo=powerbi&logoColor=f2c811&color=70a5fd" alt="Data Analytics"/>
 </p>
 
-<!-- ===================== LOGOS (replaces old Work Mode badges) ===================== -->
+<!-- ===================== WORK MODE ===================== -->
+<h2 align="center"><img src="assets/logo3.png" height="38" align="absmiddle" alt="logo"/>&nbsp;Work Mode</h2>
+
 <p align="center">
-  <img src="assets/logo4.png" height="70" alt="Logo 1"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/logo3.png" height="70" alt="Logo 2"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/logo2.png" height="70" alt="Logo 3"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="assets/logo1.png" height="70" alt="Logo 4"/>
+  <img src="https://img.shields.io/badge/Hybrid-70a5fd?style=for-the-badge&logo=googlemaps&logoColor=1a1b27" alt="Hybrid"/>
+  <img src="https://img.shields.io/badge/Onsite-bf91f3?style=for-the-badge&logo=homeassistant&logoColor=1a1b27" alt="Onsite"/>
+  <img src="https://img.shields.io/badge/Remote-9ece6a?style=for-the-badge&logo=googlechrome&logoColor=1a1b27" alt="Remote"/>
 </p>
 
+<p align="center"><i>Flexible to work Hybrid, Onsite or Remote</i></p>
+
 <!-- ===================== TECH STACK ===================== -->
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center"><img src="assets/logo1.png" height="38" align="absmiddle" alt="logo"/>&nbsp;Tech Stack</h2>
 
 <h3 align="center">Languages and Frontend</h3>
 <p align="center">
@@ -132,7 +132,7 @@
 </p>
 
 <!-- ===================== FOOTER ===================== -->
-<h2 align="center">📫 Let's Connect</h2>
+<h2 align="center"><img src="assets/logo4.png" height="38" align="absmiddle" alt="logo"/>&nbsp;Let's Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-faizan-farooq-8bab35372">
